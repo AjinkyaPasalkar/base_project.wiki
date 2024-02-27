@@ -1,0 +1,24 @@
+# ./mcal
+## 1. RCC
+1. Init system clock
+2. Enable/Disable clock for specific peripheral
+## 2. GPIO
+1. Set pin mode
+2. Set pin direction
+3. Read pin status
+4. Write pin status
+## 3. SPI
+1. Init SPI
+2. Transmit message
+3. Receive message
+## 4. ...
+
+# ./services
+1. Bluetooth module
+2. Wifi module
+3. Solenoids
+4. ...
+
+# ./application
+1. https server
+2. ...
