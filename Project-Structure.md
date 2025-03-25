@@ -2,6 +2,9 @@
 ## 1. RCC
 1. Init system clock
 2. Enable/Disable clock for specific peripheral
+
+Functions
+1. clock_init(&config)
 ## 2. Port
 1. Set pin mode
 ## 3. Dio
